@@ -22,7 +22,7 @@ import java.lang.reflect.Proxy;
 
 public class Main {
 
-//    public static void main(String[] args) {
+    public static void main(String[] args) {
 //        // 1. the proxy pattern: extra stuff lives in the proxy, business class untouched
 //        System.out.println("--- 1. static proxy ---");
 //        AccountService account = new AccountServiceProxy(new AccountServiceImpl());
@@ -73,7 +73,7 @@ public class Main {
 //
 //        System.out.println();
 
-        // 5. lab 2 in the container: the proxy is a bean other code could @Autowired
+        // 5.  in the container: the proxy is a bean other code could @Autowired
         System.out.println("--- 5. ProxyFactoryBean ---");
         try (AnnotationConfigApplicationContext ctx =
                      new AnnotationConfigApplicationContext(AppConfig.class)) {
