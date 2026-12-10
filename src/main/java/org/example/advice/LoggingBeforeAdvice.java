@@ -5,7 +5,6 @@ import org.springframework.aop.MethodBeforeAdvice;
 import java.lang.reflect.Method;
 import java.util.Arrays;
 
-// runs just before the target method
 public class LoggingBeforeAdvice implements MethodBeforeAdvice {
 
     @Override

@@ -1,6 +1,5 @@
 package org.example.banking;
 
-// the real object - pure business logic, nothing else
 public class AccountServiceImpl implements AccountService {
 
     @Override

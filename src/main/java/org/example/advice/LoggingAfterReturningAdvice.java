@@ -4,7 +4,6 @@ import org.springframework.aop.AfterReturningAdvice;
 
 import java.lang.reflect.Method;
 
-// runs only after a normal return (null for void methods), never on exception
 public class LoggingAfterReturningAdvice implements AfterReturningAdvice {
 
     @Override
